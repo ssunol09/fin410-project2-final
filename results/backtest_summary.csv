@@ -1,0 +1,4 @@
+strategy,total_return_pct,annualized_return_pct,sharpe,max_drawdown_pct,share_of_capital_invested_pct
+Logistic regression,-64.52,-58.84,-1.749,-66.68,52.5
+Random forest,-66.51,-60.83,-1.888,-68.1,55.3
+Buy and hold,-63.51,-57.84,-1.235,-68.37,100.0

@@ -1,0 +1,45 @@
+{
+  "seed": 42,
+  "train_start": "2021-01-31",
+  "train_end": "2025-09-28",
+  "test_start": "2025-09-30",
+  "test_end": "2026-11-29",
+  "n_train_rows": 17020,
+  "n_test_rows": 4260,
+  "n_test_days": 426,
+  "majority_accuracy": 0.5333,
+  "logistic": {
+    "accuracy": 0.5038,
+    "auc": 0.5051
+  },
+  "random_forest": {
+    "accuracy": 0.4993,
+    "auc": 0.5095
+  },
+  "backtest": [
+    {
+      "strategy": "Logistic regression",
+      "total_return_pct": -64.52,
+      "annualized_return_pct": -58.84,
+      "sharpe": -1.749,
+      "max_drawdown_pct": -66.68,
+      "share_of_capital_invested_pct": 52.5
+    },
+    {
+      "strategy": "Random forest",
+      "total_return_pct": -66.51,
+      "annualized_return_pct": -60.83,
+      "sharpe": -1.888,
+      "max_drawdown_pct": -68.1,
+      "share_of_capital_invested_pct": 55.3
+    },
+    {
+      "strategy": "Buy and hold",
+      "total_return_pct": -63.51,
+      "annualized_return_pct": -57.84,
+      "sharpe": -1.235,
+      "max_drawdown_pct": -68.37,
+      "share_of_capital_invested_pct": 100.0
+    }
+  ]
+}
